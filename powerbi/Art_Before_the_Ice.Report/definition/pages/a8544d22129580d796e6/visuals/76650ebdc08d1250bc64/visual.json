@@ -1,0 +1,57 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "76650ebdc08d1250bc64",
+  "position": {
+    "x": 64,
+    "y": 224.00000000000003,
+    "z": 6000,
+    "height": 224.00000000000003,
+    "width": 896.00000000000011,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "construction suggests that it may have been designed for movement and perhaps accompanied by its own set of clothing.",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Again, we see the stylized characteristics of rounded features, a high polish, and particular attention to genital anatomy. What is especially interesting is that this figure appears to have been constructed with a specific purpose beyond that of a static image, possibly that of a toy.",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

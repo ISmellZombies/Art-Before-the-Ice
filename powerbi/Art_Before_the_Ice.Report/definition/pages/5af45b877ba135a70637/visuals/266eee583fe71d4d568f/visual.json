@@ -1,0 +1,91 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "266eee583fe71d4d568f",
+  "position": {
+    "x": 64,
+    "y": 223.99999999999997,
+    "z": 6000,
+    "height": 544,
+    "width": 608,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Prehistoric Artists were not limited to one way of representing the human body. After all, the vast majority of bodily human representation found in the record is overwhelmingly genitalia and animal forms. Many are distinct in their style from one Vulva to the next. But the information encoded into the Venus idiom persists through generations of artists choosing to make specific stylized choices for a specific outcome. ",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Of the thousands of human-images left behind by our ancestors, only seven have survived the ice and eons to come down to us whole. The seven-object analytical collection includes male, female, and hybrid representations spanning approximately ",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  },
+                  {
+                    "value": "38,145 BP",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  },
+                  {
+                    "value": " to the Last Glacier Maximum (LGM) at ",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  },
+                  {
+                    "value": "25,000 BP.",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  },
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

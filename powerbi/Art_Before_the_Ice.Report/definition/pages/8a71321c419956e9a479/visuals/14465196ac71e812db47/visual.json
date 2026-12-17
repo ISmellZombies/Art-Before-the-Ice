@@ -1,0 +1,133 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "14465196ac71e812db47",
+  "position": {
+    "x": 64,
+    "y": 192,
+    "z": 4000,
+    "height": 1104,
+    "width": 880,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "But are these objects rare to begin with? If so few objects survive, how many might originally have existed? ",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "For an object to appear in the archaeological record, it must first survive, subsequently be discovered, and finally be recognized for what it is. The process is rare only because geography and time are vast and the searched areas are small.",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Said another way:",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Constantia",
+                      "fontStyle": "italic",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  },
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontStyle": "italic",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  },
+                  {
+                    "value": "The frequency of finding a dinosaur fossil is around 1 in 10,000,000. Many millions of dinosaur specimens will never be discovered purely because, even if they were fossilized, we will never find them. So while it's impossible, for now, to understand the how ubiquitous the Venus objects must have been during the Gravettian/Acheulean era, the mathematical relationship of manufacture to discovery ",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  },
+                  {
+                    "value": "can ",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontStyle": "italic",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  },
+                  {
+                    "value": "be expressed:",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

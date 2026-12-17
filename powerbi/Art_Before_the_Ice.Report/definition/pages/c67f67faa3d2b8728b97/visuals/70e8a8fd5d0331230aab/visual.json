@@ -1,0 +1,153 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "70e8a8fd5d0331230aab",
+  "position": {
+    "x": 64,
+    "y": 760,
+    "z": 6,
+    "height": 560,
+    "width": 880,
+    "tabOrder": 6
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "The Venus was not confined to one settlement, one valley, or one population, instead its found across the considerable geography of the European landscape.",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "The ",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  },
+                  {
+                    "value": "recurrence ",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontStyle": "italic",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  },
+                  {
+                    "value": "of recognizable symbolic information across this geography ",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  },
+                  {
+                    "value": "itself ",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontStyle": "italic",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  },
+                  {
+                    "value": "supports the existence of cultural connectivity between prehistoric populations.",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "The study does not claim to know how those populations communicated, how frequently they encountered one another, or precisely which routes connected them. But it does argue that the information was shared commonly enough that idioms persisted for thousands of years. ",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "* ",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  },
+                  {
+                    "value": "Author's speculation:",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  },
+                  {
+                    "value": " European river systems may have provided established corridors of trade and cultural exchange through which this information circulated.",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,18 @@
+// Welcome to DAX query view! Learn more about DAX queries at https://aka.ms/dax-queries.
+// Right-click on tables, columns, or measures in the data pane to access quick queries, or ask Copilot for help writing DAX.
+
+// Select "Run" to try this sample DAX query.
+EVALUATE
+    TOPN(100, 'Artifacts')
+EVALUATE
+ROW (
+    "Article", COUNTROWS ( 'Article' ),
+    "Artifacts", COUNTROWS ( 'Artifacts' ),
+    "Conjecture", COUNTROWS ( 'Conjecture' ),
+    "Pd", COUNTROWS ( 'Pd' ),
+    "Pi", COUNTROWS ( 'Pi' ),
+    "Ps", COUNTROWS ( 'Ps' ),
+    "RoadCategory", COUNTROWS ( 'RoadCategory' ),
+    "RoadLocality", COUNTROWS ( 'RoadLocality' ),
+    "Total", COUNTROWS ( 'Article' ) + COUNTROWS ( 'Artifacts' ) + COUNTROWS ( 'Conjecture' ) + COUNTROWS ( 'Pd' ) + COUNTROWS ( 'Pi' ) + COUNTROWS ( 'Ps' ) + COUNTROWS ( 'RoadCategory' ) + COUNTROWS ( 'RoadLocality' )
+)

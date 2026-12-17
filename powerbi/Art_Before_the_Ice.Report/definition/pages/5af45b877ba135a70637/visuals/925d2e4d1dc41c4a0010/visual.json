@@ -1,0 +1,57 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "925d2e4d1dc41c4a0010",
+  "position": {
+    "x": 64,
+    "y": 880,
+    "z": 9000,
+    "height": 368,
+    "width": 592,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "The Lion-Man of Hohlenstein is among the oldest surviving examples of complete, portable anthropomorphic figures yet found. It is clear that the Lion-Man carving is already stylized, pointing to a tradition of aesthetic choices during construction that, by virtue of its developed composition and the persistence of stylized human imagery throughout the millennia that follow, must predate its appearance in the archaeological record.",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Carved from a single mammoth tusk, the body has",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

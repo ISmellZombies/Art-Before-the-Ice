@@ -1,0 +1,57 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "0cc54846b11d69c1d63a",
+  "position": {
+    "x": 64,
+    "y": 224.00000000000003,
+    "z": 6000,
+    "height": 432,
+    "width": 896.00000000000011,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Again, we see the same adult sexual morphology and stylistic choices, yet separated from the Venus of Hohle Fels by approximately 12,000 years. Despite the difference in material and method of construction, the idiom remains recognizable.",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "The most amazing discovery is of a child's fingerprint, impressed into the clay before firing. A fingerprint left by a child handling ceramics approximately 30,000 years ago offers us a glimpse into the transmission of craft tradition. Someone's child was handling the raw materials of an already sophisticated art form, perhaps learning its construction under the guidance of an adult.",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

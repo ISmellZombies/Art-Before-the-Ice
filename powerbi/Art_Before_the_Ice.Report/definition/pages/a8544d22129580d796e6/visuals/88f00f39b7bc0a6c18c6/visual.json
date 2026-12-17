@@ -1,0 +1,45 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "88f00f39b7bc0a6c18c6",
+  "position": {
+    "x": 64,
+    "y": 464,
+    "z": 9000,
+    "height": 288,
+    "width": 544,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "If interpreted as a toy, the figure points to a culture in which time was afforded to what we consider essential to childhood development: play and enrichment. It suggests that childhood games of dress-up, exploration of movement, and education about the human body may have been as rich and vital to their culture as they are to our own.",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

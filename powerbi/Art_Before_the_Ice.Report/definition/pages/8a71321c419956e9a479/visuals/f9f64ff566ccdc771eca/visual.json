@@ -1,0 +1,86 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "f9f64ff566ccdc771eca",
+  "position": {
+    "x": 64,
+    "y": 624,
+    "z": 7001,
+    "height": 192,
+    "width": 896.00000000000011,
+    "tabOrder": 7001
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "N_original = N_observed / (Ps × Pd × Pr)",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "center"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "N_original = Estimated original population | N_observed = Archaeologically recorded objects",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "14pt",
+                      "color": "#301700"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "center"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Ps = Probability of survival | Pd = Probability of discovery given survival",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "14pt",
+                      "color": "#301700"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "center"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Pr = Probability of recognition given discovery",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "14pt",
+                      "color": "#301700"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "center"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

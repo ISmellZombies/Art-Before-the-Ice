@@ -1,0 +1,45 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "592443bc17dd20a5421c",
+  "position": {
+    "x": 432,
+    "y": 592,
+    "z": 8000,
+    "height": 320,
+    "width": 512,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Whether this is meant to represent a human transformed by the pelt or a human wearing a garment made from a lion's pelt remains open to interpretation. What is evident, however, is the mastery of the art form. Specific attention has been given to rounding, polishing, and carving into the body of the ivory, producing a human being, perhaps transformed into a lion.",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

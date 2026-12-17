@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "f07f2210a765c4003182",
+  "position": {
+    "x": 400.00000000000006,
+    "y": 576,
+    "z": 9000,
+    "height": 400.00000000000006,
+    "width": 544,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "What makes this particularly significant is the distinction between the technology and the tradition. The knowledge required to construct and fire a ceramic object is technological, but the learned aesthetic choices that determine what that object becomes are cultural. Here we have physical evidence consistent with the passage of craftsmanship between generations, through which not only the technology but the stylistic choices placed upon it could be inherited. This intergenerational transmission is fundamental to the argument for culture.",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

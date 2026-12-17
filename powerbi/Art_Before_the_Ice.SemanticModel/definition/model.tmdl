@@ -1,0 +1,28 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_ProTooling = ["DevMode","TMDLView_Desktop","DaxQueryView_Desktop"]
+
+annotation PBI_QueryOrder = ["Artifacts","RoadLocality","RoadCategory","Article","Ps","Pd","Pi","Conjecture"]
+
+ref table Artifacts
+ref table RoadLocality
+ref table RoadCategory
+ref table Article
+ref table Ps
+ref table Pd
+ref table Pi
+ref table Conjecture
+ref table RarityCurve
+ref table MaterialHardness
+
+ref cultureInfo en-US
+

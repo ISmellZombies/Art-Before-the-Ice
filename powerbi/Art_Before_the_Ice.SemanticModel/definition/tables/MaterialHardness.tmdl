@@ -1,0 +1,35 @@
+table MaterialHardness
+	lineageTag: c305091a-0df4-4a4a-bc87-554edc82e9b9
+
+	column Material
+		lineageTag: 88b05a03-9e48-47c4-a74c-b47b309b5960
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Material]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Hardness
+		lineageTag: f23dfc23-5bc6-4514-a8d0-83f260f27980
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Hardness]
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Hardness Bar' = MaterialHardness[Hardness]
+		lineageTag: 8bd76a34-1b34-47cb-8bc0-503bebbd0cc6
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition MaterialHardness = calculated
+		mode: import
+		source = DATATABLE ( "Material", STRING, "Hardness", DOUBLE, { { "Chalk", 3.0 }, { "Chlorite", 2.5 }, { "Fired clay", 2.5 }, { "Limestone", 3.5 }, { "Mammoth bone", 2.5 }, { "Mammoth ivory", 2.5 }, { "Sandstone", 6.5 }, { "Serpentine", 2.5 } } )
+
+	annotation PBI_Id = bcdc6336b6844928a787dfac3dc9bcd6
+

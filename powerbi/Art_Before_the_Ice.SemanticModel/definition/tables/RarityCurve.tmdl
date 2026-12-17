@@ -1,0 +1,28 @@
+table RarityCurve
+	lineageTag: 4bd42547-deec-4412-aa18-26ad9660a6af
+
+	column 'Combined probability'
+		formatString: 0%;-0%;0%
+		lineageTag: 60235b20-a029-406e-9266-afff3bf475cc
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Combined probability]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Hypothetical population'
+		lineageTag: bfe578fd-e0c7-48c9-9d03-6f7ff3932cf1
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Hypothetical population]
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition RarityCurve = calculated
+		mode: import
+		source = SELECTCOLUMNS ( GENERATESERIES ( 1, 100, 1 ), "Combined probability", DIVIDE ( [Value], 100 ), "Hypothetical population", DIVIDE ( 700, [Value] ) )
+
+	annotation PBI_Id = a1de68cc09404ccab3495e37a4461429
+

@@ -1,0 +1,4 @@
+relationship e618e660-3444-4600-9464-f6a642e08eb6
+	fromColumn: RoadCategory.RowID
+	toColumn: RoadLocality.RowID
+

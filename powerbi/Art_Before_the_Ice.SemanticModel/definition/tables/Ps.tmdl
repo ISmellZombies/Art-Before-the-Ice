@@ -1,0 +1,23 @@
+table Ps
+	lineageTag: a1fbe4b8-ec66-49b0-aee4-016c41a94740
+
+	column Probability
+		dataType: double
+		lineageTag: cdbba7a7-672c-4b45-a805-b9d7a450dbd7
+		summarizeBy: none
+		sourceColumn: Probability
+
+	partition Ps = m
+		mode: import
+		source =
+				let
+				    Rows = Json.Document(Binary.Decompress(Binary.FromText("LczBDcMgEATAhiLLB9wBtUTuv43IGT6sgN35fu/rjufzRhNdDJGixBRL7H9YxwlIQAISkIAEJCABMWuQdm6QBmmQBmmQBmkQ/Q7pkH4eIR3SIR3SIR2iOCADMiDj/EEGZEAGZEA0EpKQhCQkTwWSkIQkxFdBClKQghSkThNSkIJ4m5AJmZAJmZAJmWcAmRCXBVmQBVmQBVmQBVlnBzknZEM2ZEM2ZEM2ZEP2O4/rfp4f", BinaryEncoding.Base64), Compression.Deflate)),
+				    Data = Table.FromRows(Rows, {"Probability"}),
+				    Typed = Table.TransformColumnTypes(Data, {{"Probability", type number}})
+				in
+				    Typed
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

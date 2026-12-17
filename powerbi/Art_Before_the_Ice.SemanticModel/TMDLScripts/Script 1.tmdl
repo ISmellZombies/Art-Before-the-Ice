@@ -1,0 +1,24 @@
+createOrReplace
+
+	table Conjecture
+		lineageTag: b9b8b717-51bf-4664-a84d-6acaddf8b73c
+
+		measure 'Hypothetical N' = DIVIDE(SELECTEDVALUE(Conjecture[Discoveries], 7), SELECTEDVALUE(Ps[Probability], 1) * SELECTEDVALUE(Pd[Probability], 1) * SELECTEDVALUE(Pi[Probability], 1))
+			lineageTag: cd0b1248-5acf-4fe5-81fb-cb8a63a1e83c
+
+		column Discoveries
+			dataType: int64
+			lineageTag: 7ce75fb1-2b90-4621-849c-cd2b94a942ee
+			summarizeBy: none
+			sourceColumn: Discoveries
+
+		partition Conjecture = m
+			mode: import
+			source =
+					let
+					    Rows = Json.Document(Binary.Decompress(Binary.FromText("JdHJEQMhDATAhPwwl5Bi2dr80zCNH8NrmgLpedr7efrJOJkn6yRO9kme1En7OjSbatNtyk27qTf9BjSiE/3eTXSiE53oRCc60YlBDGLc5xCDGMQgBjGIQUxiEpOY9wfEJCYxiUlMYhGLWMQi1v00sYhFLGIRQQQRRBBBxJ0TEUQQQWxiE5vYxCY2se9oiU1sIokkkkgiiSSSyLsNIokiiiiiiCKKKKKIugv8b/D7vj8=", BinaryEncoding.Base64), Compression.Deflate)),
+					    Data = Table.FromRows(Rows, {"Discoveries"}),
+					    Typed = Table.TransformColumnTypes(Data, {{"Discoveries", Int64.Type}})
+					in
+					    Typed
+

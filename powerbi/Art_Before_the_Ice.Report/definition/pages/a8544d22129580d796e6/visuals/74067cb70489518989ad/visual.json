@@ -1,0 +1,64 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "74067cb70489518989ad",
+  "position": {
+    "x": 64,
+    "y": 800.00000000000011,
+    "z": 8000,
+    "height": 432,
+    "width": 512,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "The Venus of Lespugue, carved from mammoth ivory, is fortunate enough to have survived with her head intact. She is perhaps one of the most recognizable examples of the maternal style, emphasizing features to the point of true exaggeration, not simply in proportion but also in their composition within the figure itself. She is balanced, polished, and beautiful to look upon.",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Interestingly, the figure also bears subtle carvings of what has been interpreted as a skirt made from spun fibers. This further",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

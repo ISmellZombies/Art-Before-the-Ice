@@ -1,0 +1,45 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "6eefb867b6bc437db374",
+  "position": {
+    "x": 64,
+    "y": 912,
+    "z": 8000,
+    "height": 336,
+    "width": 640,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "She is beautiful. The Venus of Dolní Věstonice is among the earliest known examples of ceramics. As experts have worked through the incredible information preserved within her body, it was found that she was constructed using a two-part ceramic method. This is particularly striking because the process appears already developed, pointing to a tradition of ceramic craftsmanship that must predate her appearance in the archaeological record.",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

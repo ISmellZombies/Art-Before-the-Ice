@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "9e5a5080e8832a040299",
+  "position": {
+    "x": 64,
+    "y": 1048,
+    "z": 10000,
+    "height": 32,
+    "width": 288,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "13 / VENUS STUDY",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "14pt",
+                      "color": "#c99a2e"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

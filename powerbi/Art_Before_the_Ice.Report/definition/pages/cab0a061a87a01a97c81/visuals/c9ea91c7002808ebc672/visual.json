@@ -1,0 +1,45 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "c9ea91c7002808ebc672",
+  "position": {
+    "x": 432,
+    "y": 992.00000000000011,
+    "z": 10000,
+    "height": 256,
+    "width": 512,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Among the earliest known whole human images, the Venus of Hohle Fels represents the oldest known portable image of a voluptuous female figure. This ancient female body already shares all the defining characteristics of the later tradition of stylized maternal Venus figures, complete",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

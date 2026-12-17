@@ -1,0 +1,134 @@
+table Artifacts
+	lineageTag: 97c4ea0f-5395-4959-ba32-5efa26cbd508
+
+	measure 'Artifact Count' = COUNTROWS(Artifacts)
+		lineageTag: 89f55127-c9c3-41b0-9852-304f919d052f
+
+	measure 'Midpoint BP' = MAX(Artifacts[MidBP])
+		lineageTag: 1d069f03-45bd-4511-a7fa-fabcdffbf1cf
+
+	measure 'Older BP' = MAX(Artifacts[OlderBP])
+		lineageTag: a8e19f04-74a7-4a91-adcf-0e0f59188d51
+
+	measure 'Younger BP' = MAX(Artifacts[YoungerBP])
+		lineageTag: d030a150-6dcd-48ce-adc2-a0a55d2f3fc8
+
+	measure 'Years Before Agriculture' = MAX(Artifacts[MidBP]) - 12000
+		lineageTag: 4400b4b0-4dd8-4211-87a8-3270a444ff3f
+
+	column ArtifactID
+		dataType: int64
+		lineageTag: ed0e24b4-76d0-46d5-bc74-e82307158871
+		summarizeBy: none
+		sourceColumn: ArtifactID
+
+	column Name
+		dataType: string
+		lineageTag: 1252efed-edd5-42e5-9b77-59994db6b427
+		summarizeBy: none
+		sourceColumn: Name
+
+	column DateRaw
+		dataType: string
+		lineageTag: fdb48d02-4bbd-4f38-93e0-c3a0e19df165
+		summarizeBy: none
+		sourceColumn: DateRaw
+
+	column OlderBP
+		dataType: int64
+		lineageTag: aa425fe2-da47-43be-a0b8-1896cd044e7a
+		summarizeBy: none
+		sourceColumn: OlderBP
+
+	column MidBP
+		dataType: int64
+		lineageTag: 5d772b9b-6819-4de3-abaa-5f238effc90b
+		summarizeBy: none
+		sourceColumn: MidBP
+
+	column YoungerBP
+		dataType: int64
+		lineageTag: 612b036d-dcb6-418c-b4aa-d0673ce18283
+		summarizeBy: none
+		sourceColumn: YoungerBP
+
+	column Latitude
+		dataType: double
+		lineageTag: edc6064c-1a7b-4c8f-9a46-e8297597669c
+		summarizeBy: none
+		sourceColumn: Latitude
+
+	column Longitude
+		dataType: double
+		lineageTag: c81ea3bc-d888-4258-80b9-45c08b189432
+		summarizeBy: none
+		sourceColumn: Longitude
+
+	column Material
+		dataType: string
+		lineageTag: 4b15d2d2-fcad-427e-b83c-24d6d20d9b55
+		summarizeBy: none
+		sourceColumn: Material
+
+	column Representation
+		dataType: string
+		lineageTag: 358f7722-5eec-47a9-98f9-aec4b13d9930
+		summarizeBy: none
+		sourceColumn: Representation
+
+	column ImagePath
+		dataType: string
+		lineageTag: e34f9059-23ff-4e81-bbd9-51a7cfd48885
+		summarizeBy: none
+		sourceColumn: ImagePath
+
+	column SourceRow
+		dataType: int64
+		lineageTag: f61c4080-4b51-4b0b-a3f8-3d8c352c32d7
+		summarizeBy: none
+		sourceColumn: SourceRow
+
+	column 'Material Display' = SUBSTITUTE(Artifacts[Material], " (ceramic)", "")
+		lineageTag: 821dae7e-56a1-48c6-8a0f-6986c9e5b8b9
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Hardness
+		dataType: double
+		formatString: 0.00
+		lineageTag: e19f8196-5b1a-479d-80e1-c8c20d7322f2
+		summarizeBy: none
+		sourceColumn: Hardness
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Object Name Display' = SWITCH(Artifacts[Name], "Lion-Man of Hohlenstein-Stadel", "Lion-Man", "Venus of Hohle Fels", "Hohle Fels", "Venus of Dolní Věstonice", "Dolní Věstonice", "Brno II Male Figurine", "Brno II", "Venus of Lespugue", "Lespugue", "Two-Headed Woman (Bicéphale)", "Two-Headed Woman", "Kostenki Uncompleted Venus", "Kostenki Uncompleted Venus", Artifacts[Name])
+		dataType: string
+		lineageTag: a3445dd4-000f-48f5-9c48-0e82c7e4d477
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Artifacts = m
+		mode: import
+		source =
+				let
+				    Rows = {
+				        { 1, "Lion-Man of Hohlenstein-Stadel", "41,105 BP - 38,145 BP - 35,185 BP", 41105, 38145, 35185, 48.54931, 10.17294, "Mammoth ivory", "Human-animal hybrid", "assets/Löwenmensch  Lion-Man of Hohlenstein-Stadel  Lion-man.jpg", 4, 2.5 },
+				        { 2, "Venus of Hohle Fels", "40,000 BP - 35,645 BP - 31,290 BP", 40000, 35645, 31290, 48.387, 9.75, "Mammoth ivory", "Female Representation", "assets/Venus of Hohle Fels.jpg", 5, 2.5 },
+				        { 4, "Venus of Dolní Věstonice", "27790 BP - 26,790 BP - 25790 BP", 27790, 26790, 25790, 48.894, 16.643, "Fired clay", "Female Representation", "assets/Venus of Dolní Věstonice.jpg", 7, 2.5 },
+				        { 5, "Brno II Male Figurine", "27,940 BP - 25,810 BP - 23,680 BP", 27940, 25810, 23680, 49.197, 16.607, "Mammoth ivory", "Male Representation", "assets/Brno II Male Figurine.jpg", 8, 2.5 },
+				        { 6, "Venus of Lespugue", "26,000 BP – 25,000 BP - 24,000 BP", 26000, 25000, 24000, 43.01, 0.65, "Mammoth ivory", "Female Representation", "assets/Venus of Lespugue Lespugue Venus Vénus de Lespugue.jpg", 9, 2.5 },
+				        { 7, "Two-Headed Woman (Bicéphale)", "00,000 BP - 25,000 BP - 00,000 BP", null, 25000, null, 43.789, 7.528, "Serpentine", "Female Representation", "assets/The Two-Headed Woman (Bicéphale) (Grimaldi).jpg", 10, 2.5 },
+				        { 3, "Kostenki Uncompleted Venus", "25,000 BP - 23,465 BP - 21,930 BP", 25000, 23465, 21930, 51.395, 39.045, "Mammoth ivory", "Female Representation", "assets/Kostenki Uncompleted Venus Figure 2.jpg", 11, 2.5 }
+				    },
+				    Data = Table.FromRows(Rows, {"ArtifactID", "Name", "DateRaw", "OlderBP", "MidBP", "YoungerBP", "Latitude", "Longitude", "Material", "Representation", "ImagePath", "SourceRow", "Hardness"}),
+				    Typed = Table.TransformColumnTypes(Data, {{"ArtifactID", Int64.Type}, {"Name", type text}, {"DateRaw", type text}, {"OlderBP", Int64.Type}, {"MidBP", Int64.Type}, {"YoungerBP", Int64.Type}, {"Latitude", type number}, {"Longitude", type number}, {"Material", type text}, {"Representation", type text}, {"ImagePath", type text}, {"SourceRow", Int64.Type}, {"Hardness", type number}})
+				in
+				    Typed
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

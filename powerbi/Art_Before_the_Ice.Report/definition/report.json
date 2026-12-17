@@ -1,0 +1,179 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.3.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "Fluent2-CY26SU10",
+      "reportVersionAtImport": {
+        "visual": "2.14.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "SharedResources"
+    }
+  },
+  "objects": {
+    "section": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Top'"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspacePane": [
+      {
+        "properties": {
+          "expanded": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "Fluent2-CY26SU10",
+          "path": "BaseThemes/Fluent2-CY26SU10.json",
+          "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "Background_cover39700691446679626.png",
+          "path": "Background_cover39700691446679626.png",
+          "type": "Image"
+        },
+        {
+          "name": "Brno_II_Male_Figurine_21410421158298708.png",
+          "path": "Brno_II_Male_Figurine_21410421158298708.png",
+          "type": "Image"
+        },
+        {
+          "name": "Draft_3.306447571247083128.png",
+          "path": "Draft_3.306447571247083128.png",
+          "type": "Image"
+        },
+        {
+          "name": "draft_background211218591048346993.png",
+          "path": "draft_background211218591048346993.png",
+          "type": "Image"
+        },
+        {
+          "name": "Kostenki_Uncompleted_Venus_Fig4270642710039001.png",
+          "path": "Kostenki_Uncompleted_Venus_Fig4270642710039001.png",
+          "type": "Image"
+        },
+        {
+          "name": "L_wenmensch__Lion-Man_of_Hohle35178612419261435.png",
+          "path": "L_wenmensch__Lion-Man_of_Hohle35178612419261435.png",
+          "type": "Image"
+        },
+        {
+          "name": "Lit_Background1525627270853379.png",
+          "path": "Lit_Background1525627270853379.png",
+          "type": "Image"
+        },
+        {
+          "name": "Lit_Background32189300955757083.png",
+          "path": "Lit_Background32189300955757083.png",
+          "type": "Image"
+        },
+        {
+          "name": "Lit_Background36416210214036404.png",
+          "path": "Lit_Background36416210214036404.png",
+          "type": "Image"
+        },
+        {
+          "name": "Lit_Background4129388372241224.png",
+          "path": "Lit_Background4129388372241224.png",
+          "type": "Image"
+        },
+        {
+          "name": "Lit_Background4521588922719476.png",
+          "path": "Lit_Background4521588922719476.png",
+          "type": "Image"
+        },
+        {
+          "name": "Lit_Background4717760232668805.png",
+          "path": "Lit_Background4717760232668805.png",
+          "type": "Image"
+        },
+        {
+          "name": "Lit_Background526621462218466.png",
+          "path": "Lit_Background526621462218466.png",
+          "type": "Image"
+        },
+        {
+          "name": "Lit_Background5687097084664003.png",
+          "path": "Lit_Background5687097084664003.png",
+          "type": "Image"
+        },
+        {
+          "name": "Lit_Background8157982153537572.png",
+          "path": "Lit_Background8157982153537572.png",
+          "type": "Image"
+        },
+        {
+          "name": "Lit_Background891067911909964.png",
+          "path": "Lit_Background891067911909964.png",
+          "type": "Image"
+        },
+        {
+          "name": "Lit_Background9936753814052188.png",
+          "path": "Lit_Background9936753814052188.png",
+          "type": "Image"
+        },
+        {
+          "name": "The_Two-Headed_Woman_8008174680310668.png",
+          "path": "The_Two-Headed_Woman_8008174680310668.png",
+          "type": "Image"
+        },
+        {
+          "name": "Venus_of_Doln__V_stonice_28099440279370883.png",
+          "path": "Venus_of_Doln__V_stonice_28099440279370883.png",
+          "type": "Image"
+        },
+        {
+          "name": "Venus_of_Hohle_fels_half8532581057696222.png",
+          "path": "Venus_of_Hohle_fels_half8532581057696222.png",
+          "type": "Image"
+        },
+        {
+          "name": "Venus_of_Hohle_fels05539283954192942.png",
+          "path": "Venus_of_Hohle_fels05539283954192942.png",
+          "type": "Image"
+        },
+        {
+          "name": "Venus_of_Lespugue_Lespugue_Ven5309822197369073.png",
+          "path": "Venus_of_Lespugue_Lespugue_Ven5309822197369073.png",
+          "type": "Image"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": true,
+    "useDefaultAggregateDisplayName": true
+  }
+}

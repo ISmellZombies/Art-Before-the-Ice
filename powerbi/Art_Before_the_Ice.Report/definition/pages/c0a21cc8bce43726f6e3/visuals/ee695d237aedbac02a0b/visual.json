@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "ee695d237aedbac02a0b",
+  "position": {
+    "x": 64,
+    "y": 64,
+    "z": 5000,
+    "height": 48,
+    "width": 895.99999999999989,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Art before the Ice / Venus Study - Unified Semantic Framework",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "18pt",
+                      "color": "#301700"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

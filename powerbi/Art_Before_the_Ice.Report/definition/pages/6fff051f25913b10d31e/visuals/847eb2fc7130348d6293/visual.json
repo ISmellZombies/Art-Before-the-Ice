@@ -1,0 +1,76 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "847eb2fc7130348d6293",
+  "position": {
+    "x": 64,
+    "y": 224.00000000000003,
+    "z": 6000,
+    "height": 432,
+    "width": 896.00000000000011,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "with an amplified bosom, prominent posterior, apparent nudity, and special emphasis on the vulva. ",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "She is shown with her arms resting beneath her breasts on her stomach, with multiple deeply etched lines running horizontally across her abdomen. Further, her belly button and exaggerated genitals receive emphasis comparable to that of her breasts, while mundane details, such as her feet, are absent entirely.",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Strikingly, she has no head, but this is intentional by design. When the figure is turned on its side, the nodule atop her shoulders is quickly revealed to be a perforated loop, presumably through which a band of some kind could be threaded, allowing the object to be worn or carried without the use of the hands.",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "20pt",
+                      "color": "#301700"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "563ce72a5d546c06620f",
+  "position": {
+    "x": 98.232558139534888,
+    "y": 598.60465116279067,
+    "z": 2000,
+    "height": 41.441860465116278,
+    "width": 627.76744186046517,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "The Birth of Venus - 50, 000 BP to 20,000 BP",
+                    "textStyle": {
+                      "fontFamily": "Constantia",
+                      "fontSize": "24pt",
+                      "color": "#ffffff"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

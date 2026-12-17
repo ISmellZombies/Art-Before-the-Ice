@@ -1,0 +1,6170 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "artifact.material": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Artifacts",
+			          "ConceptualProperty": "Material"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "material": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "physical": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "substantial": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "solid": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "central": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "substantive": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "Material type": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "artifact.artifact_count": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Artifacts",
+			          "ConceptualProperty": "Artifact Count"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "artifact count": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "artifact amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "artifact.name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Artifacts",
+			          "ConceptualProperty": "Name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ],
+			      "NameType": "Name"
+			    },
+			    "artifact.longitude": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Artifacts",
+			          "ConceptualProperty": "Longitude"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "longitude": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "artifact.latitude": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Artifacts",
+			          "ConceptualProperty": "Latitude"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "latitude": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "leeway": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "freedom": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "autonomy": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "liberty": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "opportunity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "room": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "scope": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "space": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "rope": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "location": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        }
+			      ]
+			    },
+			    "artifact.mid_BP": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Artifacts",
+			          "ConceptualProperty": "MidBP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mid BP": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "MidBP": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "BP": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "artifact.older_BP1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Artifacts",
+			          "ConceptualProperty": "OlderBP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "older BP": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "OlderBP": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "BP": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "artifact.younger_BP1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Artifacts",
+			          "ConceptualProperty": "YoungerBP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "younger BP": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "YoungerBP": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "BP": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "artifact.years_before_agriculture": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Artifacts",
+			          "ConceptualProperty": "Years Before Agriculture"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "years before agriculture": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "century before agriculture": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "eon before agriculture": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "age before agriculture": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "existence before agriculture": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "duration before agriculture": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "being before agriculture": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "living before agriculture": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "lifetime before agriculture": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        }
+			      ]
+			    },
+			    "road_category.category": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RoadCategory",
+			          "ConceptualProperty": "Category"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "category": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "classification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "grouping": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "kind": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "road_category.eligible_category_rows": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RoadCategory",
+			          "ConceptualProperty": "Eligible Category Rows"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "eligible category rows": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "rows": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "category rows": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "eligible classification row": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "classification row": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "eligible class row": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "eligible group row": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "eligible type row": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "eligible grouping row": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "eligible kind row": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "class row": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "group row": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "type row": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "pd.probability": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Pd",
+			          "ConceptualProperty": "Probability"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "probability": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "likelihood": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "possibility": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "chance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "prospect": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "conjecture.discovery": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Conjecture",
+			          "ConceptualProperty": "Discoveries"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "discovery": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "detection": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "location": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "finding": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "unearthing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "sighting": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "encounter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "innovation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "invention": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "breakthrough": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "conjecture.hypothetical_n": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Conjecture",
+			          "ConceptualProperty": "Hypothetical N"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hypothetical n": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "n": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "pi.probability": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Pi",
+			          "ConceptualProperty": "Probability"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "probability": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "likelihood": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "possibility": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "chance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "prospect": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "ps.probability": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Ps",
+			          "ConceptualProperty": "Probability"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "probability": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "likelihood": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "possibility": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "chance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "prospect": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "artifact": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Artifacts"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "artifact": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "thing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "relic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "product": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "object": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "item": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "piece": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "artifact.artifact_ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Artifacts",
+			          "ConceptualProperty": "ArtifactID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "artifact ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "ArtifactID": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "artifact identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "artifact identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "artifact identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "artifact credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ],
+			      "NameType": "Identifier"
+			    },
+			    "artifact.date_raw": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Artifacts",
+			          "ConceptualProperty": "DateRaw"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "date raw": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "DateRaw": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "moment raw": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "period raw": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "artifact.representation": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Artifacts",
+			          "ConceptualProperty": "Representation"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "representation": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "depiction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "illustration": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "demonstration": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "exemplification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "picture": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "symbol": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "image": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "sign": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "statement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "complaint": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        }
+			      ]
+			    },
+			    "artifact.image_path": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Artifacts",
+			          "ConceptualProperty": "ImagePath"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "image path": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ImagePath": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "path": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "image pathway": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "image footpath": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "pathway": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "footpath": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "image trail": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "image track": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "image route": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "trail": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "track": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "route": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "artifact.source_row": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Artifacts",
+			          "ConceptualProperty": "SourceRow"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "source row": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "SourceRow": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "row": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "source line": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "artifact.material_display": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Artifacts",
+			          "ConceptualProperty": "Material Display"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "material display": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "material exhibition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "material presentation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "material demonstration": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "material spectacle": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "material ceremony": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "material pageant": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "material show": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "material parade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "artifact.midpoint_BP": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Artifacts",
+			          "ConceptualProperty": "Midpoint BP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "midpoint BP": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "BP": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "artifact.older_BP": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Artifacts",
+			          "ConceptualProperty": "Older BP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "older BP": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "BP": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "artifact.younger_BP": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Artifacts",
+			          "ConceptualProperty": "Younger BP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "younger BP": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "BP": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "road_locality": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RoadLocality"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "road locality": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "RoadLocality": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "road vicinity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "road ghetto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "road region": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "road area": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "road neighborhood": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "road zone": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "road section": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "road quarter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "road district": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "road environment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        }
+			      ]
+			    },
+			    "road_locality.row_ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RoadLocality",
+			          "ConceptualProperty": "RowID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "row ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "RowID": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "row": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "row identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "row identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "row identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "row credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "line id": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "road_locality.longitude": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RoadLocality",
+			          "ConceptualProperty": "Longitude"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "longitude": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "road_locality.latitude": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RoadLocality",
+			          "ConceptualProperty": "Latitude"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "latitude": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "leeway": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "freedom": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "autonomy": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "liberty": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "opportunity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "room": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "scope": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "space": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "rope": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "location": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        }
+			      ]
+			    },
+			    "road_locality.locality": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RoadLocality",
+			          "ConceptualProperty": "Locality"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "locality": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "vicinity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "ghetto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "region": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "area": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "neighborhood": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "zone": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "quarter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "district": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "environment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "locale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        }
+			      ]
+			    },
+			    "road_locality.low": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RoadLocality",
+			          "ConceptualProperty": "Low"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "low": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "little": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "squat": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "low-slung": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "short": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "small": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "soothing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "quiet": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "gentle": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "faint": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "road_locality.mid": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RoadLocality",
+			          "ConceptualProperty": "Mid"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mid": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "middle": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "mean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "normal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "standard": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "median": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "central": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "intermediate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "internal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "medium": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "inside": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "road_locality.high": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RoadLocality",
+			          "ConceptualProperty": "High"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "high": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "great": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "extreme": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "road_locality.site_type": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RoadLocality",
+			          "ConceptualProperty": "SiteType"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "site type": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "SiteType": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "type": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "site category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "site genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "site manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "site variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "site brand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "site class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "site kind": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "road_locality.country": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RoadLocality",
+			          "ConceptualProperty": "Country"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "country": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "nation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "location": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ]
+			    },
+			    "road_locality.category_raw": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RoadLocality",
+			          "ConceptualProperty": "CategoryRaw"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "category raw": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "CategoryRaw": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "classification raw": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "class raw": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "group raw": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "type raw": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "grouping raw": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "kind raw": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "road_locality.eligible_localities": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RoadLocality",
+			          "ConceptualProperty": "Eligible Localities"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "eligible localities": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "localities": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "road_locality.undated_localities": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RoadLocality",
+			          "ConceptualProperty": "Undated Localities"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "undated localities": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "localities": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "road_category": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RoadCategory"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "road category": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "RoadCategory": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "road classification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "road class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "road group": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "road type": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "road grouping": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "road kind": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "road_category.row_ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RoadCategory",
+			          "ConceptualProperty": "RowID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "row ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "RowID": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "row": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "row identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "row identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "row identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "row credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "line id": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "road_category.category_share": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RoadCategory",
+			          "ConceptualProperty": "Category Share"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "category share": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "share": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "classification share": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "class share": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "group share": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "type share": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "grouping share": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "kind share": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "category part": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "category portion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "category segment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "category cut": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "article": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Article"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "article": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "thing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "artefact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "object": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "item": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "piece": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "commentary": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "exposé": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "editorial": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "critique": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "expose": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "article.section_ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Article",
+			          "ConceptualProperty": "SectionID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "section ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "SectionID": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "section": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "section identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "section identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "section identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "section credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "unit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "subdivision": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "division": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "piece": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "segment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "slice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "article.page_ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Article",
+			          "ConceptualProperty": "PageID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "page ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "PageID": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "page": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "page identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "page identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "page identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "page credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "sheet": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "side": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "leaf": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "folio": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "article.heading": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Article",
+			          "ConceptualProperty": "Heading"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "heading": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "header": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "slogan": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "legend": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "caption": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "headline": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "banner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "direction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "trajectory": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "bearing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "article.markdown": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Article",
+			          "ConceptualProperty": "Markdown"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "markdown": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "reduction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "concession": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "discount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "ps": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Ps"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ps": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "pd": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Pd"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "pd": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "pi": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Pi"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "pi": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "conjecture": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Conjecture"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "conjecture": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "guesswork": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "estimation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "inference": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "speculation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "assumption": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "supposition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "guess": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "surmise": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "rarity_curve": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RarityCurve"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "rarity curve": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "RarityCurve": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "curve": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "rarity curvature": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "curvature": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "rarity arc": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "rarity bend": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "rarity bow": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "rarity arch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "rarity camber": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "rarity turn": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "arc": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "bend": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "rarity_curve.combined_probability": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RarityCurve",
+			          "ConceptualProperty": "Combined probability"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "combined probability": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "combined likelihood": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "combined possibility": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "combined chance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "combined prospect": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "rarity_curve.hypothetical_population": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RarityCurve",
+			          "ConceptualProperty": "Hypothetical population"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hypothetical population": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "population": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "hypothetical populace": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "hypothetical person": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "populace": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "person": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "material_hardness": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MaterialHardness"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "material hardness": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "MaterialHardness": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "material rigidity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "material stiffness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "material firmness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "material inflexibility": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "material solidity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "material toughness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "material resistance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "material stability": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        }
+			      ]
+			    },
+			    "material_hardness.material": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MaterialHardness",
+			          "ConceptualProperty": "Material"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "material": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "physical": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "substantial": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "solid": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "central": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "substantive": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "material_hardness.hardness": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MaterialHardness",
+			          "ConceptualProperty": "Hardness"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hardness": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "rigidity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "stiffness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "firmness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "inflexibility": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "solidity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "toughness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "resistance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "stability": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "material_hardness.hardness_bar": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MaterialHardness",
+			          "ConceptualProperty": "Hardness Bar"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hardness bar": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "rigidity bar": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "stiffness bar": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "firmness bar": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "inflexibility bar": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "solidity bar": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "toughness bar": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "resistance bar": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "stability bar": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        }
+			      ]
+			    },
+			    "article.hardness_for_object": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Article",
+			          "ConceptualProperty": "Hardness for Object"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hardness for object": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "rigidity for object": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "stiffness for object": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "firmness for object": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "inflexibility for object": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "solidity for object": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "toughness for object": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "resistance for object": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "stability for object": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        }
+			      ]
+			    },
+			    "artifacts.object_name_display": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Artifacts",
+			          "ConceptualProperty": "Object Name Display"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Object name": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "artifacts.hardness": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Artifacts",
+			          "ConceptualProperty": "Hardness"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Mohs hardness": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "rarity_curve_has_hypothetical_population": {
+			      "Binding": {
+			        "ConceptualEntity": "RarityCurve"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "rarity_curve": {
+			          "Target": {
+			            "Entity": "rarity_curve"
+			          }
+			        },
+			        "rarity_curve.hypothetical_population": {
+			          "Target": {
+			            "Entity": "rarity_curve.hypothetical_population"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "rarity_curve"
+			            },
+			            "Object": {
+			              "Role": "rarity_curve.hypothetical_population"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "rarity_curves_have_hypothetical_populations"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "rarity_curve"
+			            },
+			            "Adjectives": [
+			              {
+			                "large": {
+			                  "State": "Generated"
+			                }
+			              },
+			              {
+			                "big": {
+			                  "State": "Generated"
+			                }
+			              },
+			              {
+			                "populated": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "small": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "rarity_curve.hypothetical_population"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hypothetical_population_indicates_how_large_rarity_curves_are"
+			        }
+			      ]
+			    },
+			    "rarity_curve_has_combined_probability": {
+			      "Binding": {
+			        "ConceptualEntity": "RarityCurve"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "rarity_curve": {
+			          "Target": {
+			            "Entity": "rarity_curve"
+			          }
+			        },
+			        "rarity_curve.combined_probability": {
+			          "Target": {
+			            "Entity": "rarity_curve.combined_probability"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "rarity_curve"
+			            },
+			            "Object": {
+			              "Role": "rarity_curve.combined_probability"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "rarity_curves_have_combined_probabilities"
+			        }
+			      ]
+			    },
+			    "article_has_markdown": {
+			      "Binding": {
+			        "ConceptualEntity": "Article"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "article": {
+			          "Target": {
+			            "Entity": "article"
+			          }
+			        },
+			        "article.markdown": {
+			          "Target": {
+			            "Entity": "article.markdown"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "article"
+			            },
+			            "Object": {
+			              "Role": "article.markdown"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "articles_have_markdowns"
+			        }
+			      ]
+			    },
+			    "article_has_heading": {
+			      "Binding": {
+			        "ConceptualEntity": "Article"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "article": {
+			          "Target": {
+			            "Entity": "article"
+			          }
+			        },
+			        "article.heading": {
+			          "Target": {
+			            "Entity": "article.heading"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "article"
+			            },
+			            "Object": {
+			              "Role": "article.heading"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "articles_have_heading"
+			        }
+			      ]
+			    },
+			    "article_has_page_ID": {
+			      "Binding": {
+			        "ConceptualEntity": "Article"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "article": {
+			          "Target": {
+			            "Entity": "article"
+			          }
+			        },
+			        "article.page_ID": {
+			          "Target": {
+			            "Entity": "article.page_ID"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "article"
+			            },
+			            "Object": {
+			              "Role": "article.page_ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "articles_have_page_ID"
+			        }
+			      ]
+			    },
+			    "article_has_section_ID": {
+			      "Binding": {
+			        "ConceptualEntity": "Article"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "article": {
+			          "Target": {
+			            "Entity": "article"
+			          }
+			        },
+			        "article.section_ID": {
+			          "Target": {
+			            "Entity": "article.section_ID"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "article"
+			            },
+			            "Object": {
+			              "Role": "article.section_ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "articles_have_section_ID"
+			        }
+			      ]
+			    },
+			    "road_locality_has_road_category_category_share": {
+			      "Binding": {
+			        "ConceptualEntity": "RoadLocality"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "road_locality": {
+			          "Target": {
+			            "Entity": "road_locality"
+			          }
+			        },
+			        "road_category.category_share": {
+			          "Target": {
+			            "Entity": "road_category.category_share"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "road_locality"
+			            },
+			            "Object": {
+			              "Role": "road_category.category_share"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "road_localities_have_category_share"
+			        }
+			      ]
+			    },
+			    "road_category_has_category_share": {
+			      "Binding": {
+			        "ConceptualEntity": "RoadCategory"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "road_category": {
+			          "Target": {
+			            "Entity": "road_category"
+			          }
+			        },
+			        "road_category.category_share": {
+			          "Target": {
+			            "Entity": "road_category.category_share"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "road_category"
+			            },
+			            "Object": {
+			              "Role": "road_category.category_share"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "road_categories_have_category_share"
+			        }
+			      ]
+			    },
+			    "road_locality_has_undated_localities": {
+			      "Binding": {
+			        "ConceptualEntity": "RoadLocality"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "road_locality": {
+			          "Target": {
+			            "Entity": "road_locality"
+			          }
+			        },
+			        "road_locality.undated_localities": {
+			          "Target": {
+			            "Entity": "road_locality.undated_localities"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "road_locality"
+			            },
+			            "Object": {
+			              "Role": "road_locality.undated_localities"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "road_localities_have_undated_localities"
+			        }
+			      ]
+			    },
+			    "road_locality_has_eligible_localities": {
+			      "Binding": {
+			        "ConceptualEntity": "RoadLocality"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "road_locality": {
+			          "Target": {
+			            "Entity": "road_locality"
+			          }
+			        },
+			        "road_locality.eligible_localities": {
+			          "Target": {
+			            "Entity": "road_locality.eligible_localities"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "road_locality"
+			            },
+			            "Object": {
+			              "Role": "road_locality.eligible_localities"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "road_localities_have_eligible_localities"
+			        }
+			      ]
+			    },
+			    "road_locality_has_category_raw": {
+			      "Binding": {
+			        "ConceptualEntity": "RoadLocality"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "road_locality": {
+			          "Target": {
+			            "Entity": "road_locality"
+			          }
+			        },
+			        "road_locality.category_raw": {
+			          "Target": {
+			            "Entity": "road_locality.category_raw"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "road_locality"
+			            },
+			            "Object": {
+			              "Role": "road_locality.category_raw"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "road_localities_have_category_raw"
+			        }
+			      ]
+			    },
+			    "road_locality_has_country": {
+			      "Binding": {
+			        "ConceptualEntity": "RoadLocality"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "road_locality": {
+			          "Target": {
+			            "Entity": "road_locality"
+			          }
+			        },
+			        "road_locality.country": {
+			          "Target": {
+			            "Entity": "road_locality.country"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "road_locality"
+			            },
+			            "Object": {
+			              "Role": "road_locality.country"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "road_localities_have_countries"
+			        }
+			      ]
+			    },
+			    "road_locality_has_site_type": {
+			      "Binding": {
+			        "ConceptualEntity": "RoadLocality"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "road_locality": {
+			          "Target": {
+			            "Entity": "road_locality"
+			          }
+			        },
+			        "road_locality.site_type": {
+			          "Target": {
+			            "Entity": "road_locality.site_type"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "road_locality"
+			            },
+			            "Object": {
+			              "Role": "road_locality.site_type"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "road_localities_have_site_types"
+			        }
+			      ]
+			    },
+			    "road_locality_has_high": {
+			      "Binding": {
+			        "ConceptualEntity": "RoadLocality"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "road_locality": {
+			          "Target": {
+			            "Entity": "road_locality"
+			          }
+			        },
+			        "road_locality.high": {
+			          "Target": {
+			            "Entity": "road_locality.high"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "road_locality"
+			            },
+			            "Object": {
+			              "Role": "road_locality.high"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "road_localities_have_highs"
+			        }
+			      ]
+			    },
+			    "road_locality_has_mid": {
+			      "Binding": {
+			        "ConceptualEntity": "RoadLocality"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "road_locality": {
+			          "Target": {
+			            "Entity": "road_locality"
+			          }
+			        },
+			        "road_locality.mid": {
+			          "Target": {
+			            "Entity": "road_locality.mid"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "road_locality"
+			            },
+			            "Object": {
+			              "Role": "road_locality.mid"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "road_localities_have_mid"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "road_locality"
+			            },
+			            "Adjectives": [
+			              {
+			                "mid": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "road_locality.mid"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mid_indicates_how_mid_road_localities_are"
+			        }
+			      ]
+			    },
+			    "road_locality_has_low": {
+			      "Binding": {
+			        "ConceptualEntity": "RoadLocality"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "road_locality": {
+			          "Target": {
+			            "Entity": "road_locality"
+			          }
+			        },
+			        "road_locality.low": {
+			          "Target": {
+			            "Entity": "road_locality.low"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "road_locality"
+			            },
+			            "Object": {
+			              "Role": "road_locality.low"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "road_localities_have_lows"
+			        }
+			      ]
+			    },
+			    "road_locality_has_locality": {
+			      "Binding": {
+			        "ConceptualEntity": "RoadLocality"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "road_locality": {
+			          "Target": {
+			            "Entity": "road_locality"
+			          }
+			        },
+			        "road_locality.locality": {
+			          "Target": {
+			            "Entity": "road_locality.locality"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "road_locality"
+			            },
+			            "Object": {
+			              "Role": "road_locality.locality"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "road_localities_have_localities"
+			        }
+			      ]
+			    },
+			    "road_locality_has_latitude": {
+			      "Binding": {
+			        "ConceptualEntity": "RoadLocality"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "road_locality": {
+			          "Target": {
+			            "Entity": "road_locality"
+			          }
+			        },
+			        "road_locality.latitude": {
+			          "Target": {
+			            "Entity": "road_locality.latitude"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "road_locality"
+			            },
+			            "Object": {
+			              "Role": "road_locality.latitude"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "road_localities_have_latitudes"
+			        }
+			      ]
+			    },
+			    "road_locality_has_longitude": {
+			      "Binding": {
+			        "ConceptualEntity": "RoadLocality"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "road_locality": {
+			          "Target": {
+			            "Entity": "road_locality"
+			          }
+			        },
+			        "road_locality.longitude": {
+			          "Target": {
+			            "Entity": "road_locality.longitude"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "road_locality"
+			            },
+			            "Object": {
+			              "Role": "road_locality.longitude"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "road_localities_have_longitudes"
+			        }
+			      ]
+			    },
+			    "road_locality_has_row_ID": {
+			      "Binding": {
+			        "ConceptualEntity": "RoadLocality"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "road_locality": {
+			          "Target": {
+			            "Entity": "road_locality"
+			          }
+			        },
+			        "road_locality.row_ID": {
+			          "Target": {
+			            "Entity": "road_locality.row_ID"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "road_locality"
+			            },
+			            "Object": {
+			              "Role": "road_locality.row_ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "road_localities_have_row_ID"
+			        }
+			      ]
+			    },
+			    "artifact_has_younger_BP": {
+			      "Binding": {
+			        "ConceptualEntity": "Artifacts"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "artifact": {
+			          "Target": {
+			            "Entity": "artifact"
+			          }
+			        },
+			        "artifact.younger_BP": {
+			          "Target": {
+			            "Entity": "artifact.younger_BP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "artifact"
+			            },
+			            "Object": {
+			              "Role": "artifact.younger_BP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "artifacts_have_younger_BP"
+			        }
+			      ]
+			    },
+			    "artifact_has_older_BP": {
+			      "Binding": {
+			        "ConceptualEntity": "Artifacts"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "artifact": {
+			          "Target": {
+			            "Entity": "artifact"
+			          }
+			        },
+			        "artifact.older_BP": {
+			          "Target": {
+			            "Entity": "artifact.older_BP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "artifact"
+			            },
+			            "Object": {
+			              "Role": "artifact.older_BP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "artifacts_have_older_BP"
+			        }
+			      ]
+			    },
+			    "artifact_has_midpoint_BP": {
+			      "Binding": {
+			        "ConceptualEntity": "Artifacts"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "artifact": {
+			          "Target": {
+			            "Entity": "artifact"
+			          }
+			        },
+			        "artifact.midpoint_BP": {
+			          "Target": {
+			            "Entity": "artifact.midpoint_BP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "artifact"
+			            },
+			            "Object": {
+			              "Role": "artifact.midpoint_BP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "artifacts_have_midpoint_BP"
+			        }
+			      ]
+			    },
+			    "artifact_has_material_display": {
+			      "Binding": {
+			        "ConceptualEntity": "Artifacts"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "artifact": {
+			          "Target": {
+			            "Entity": "artifact"
+			          }
+			        },
+			        "artifact.material_display": {
+			          "Target": {
+			            "Entity": "artifact.material_display"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "artifact"
+			            },
+			            "Object": {
+			              "Role": "artifact.material_display"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "artifacts_have_material_displays"
+			        }
+			      ]
+			    },
+			    "artifact_has_source_row": {
+			      "Binding": {
+			        "ConceptualEntity": "Artifacts"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "artifact": {
+			          "Target": {
+			            "Entity": "artifact"
+			          }
+			        },
+			        "artifact.source_row": {
+			          "Target": {
+			            "Entity": "artifact.source_row"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "artifact"
+			            },
+			            "Object": {
+			              "Role": "artifact.source_row"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "artifacts_have_source_rows"
+			        }
+			      ]
+			    },
+			    "artifact_has_image_path": {
+			      "Binding": {
+			        "ConceptualEntity": "Artifacts"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "artifact": {
+			          "Target": {
+			            "Entity": "artifact"
+			          }
+			        },
+			        "artifact.image_path": {
+			          "Target": {
+			            "Entity": "artifact.image_path"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "artifact"
+			            },
+			            "Object": {
+			              "Role": "artifact.image_path"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "artifacts_have_image_paths"
+			        }
+			      ]
+			    },
+			    "artifact_has_representation": {
+			      "Binding": {
+			        "ConceptualEntity": "Artifacts"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "artifact": {
+			          "Target": {
+			            "Entity": "artifact"
+			          }
+			        },
+			        "artifact.representation": {
+			          "Target": {
+			            "Entity": "artifact.representation"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "artifact"
+			            },
+			            "Object": {
+			              "Role": "artifact.representation"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "artifacts_have_representations"
+			        }
+			      ]
+			    },
+			    "artifact_has_date_raw": {
+			      "Binding": {
+			        "ConceptualEntity": "Artifacts"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "artifact": {
+			          "Target": {
+			            "Entity": "artifact"
+			          }
+			        },
+			        "artifact.date_raw": {
+			          "Target": {
+			            "Entity": "artifact.date_raw"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "artifact"
+			            },
+			            "Object": {
+			              "Role": "artifact.date_raw"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "artifacts_have_date_raw"
+			        }
+			      ]
+			    },
+			    "artifact_has_artifact_ID": {
+			      "Binding": {
+			        "ConceptualEntity": "Artifacts"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "artifact": {
+			          "Target": {
+			            "Entity": "artifact"
+			          }
+			        },
+			        "artifact.artifact_ID": {
+			          "Target": {
+			            "Entity": "artifact.artifact_ID"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "artifact"
+			            },
+			            "Object": {
+			              "Role": "artifact.artifact_ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "artifacts_have_artifact_ID"
+			        },
+			        {
+			          "Name": {
+			            "Subject": {
+			              "Role": "artifact"
+			            },
+			            "Name": {
+			              "Role": "artifact.artifact_ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "artifact_ID_are_names_IDs_of_artifacts"
+			        }
+			      ]
+			    },
+			    "ps_has_probability": {
+			      "Binding": {
+			        "ConceptualEntity": "Ps"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ps": {
+			          "Target": {
+			            "Entity": "ps"
+			          }
+			        },
+			        "ps.probability": {
+			          "Target": {
+			            "Entity": "ps.probability"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ps"
+			            },
+			            "Object": {
+			              "Role": "ps.probability"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "PSs_have_probabilities"
+			        }
+			      ]
+			    },
+			    "pi_has_probability": {
+			      "Binding": {
+			        "ConceptualEntity": "Pi"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pi": {
+			          "Target": {
+			            "Entity": "pi"
+			          }
+			        },
+			        "pi.probability": {
+			          "Target": {
+			            "Entity": "pi.probability"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pi"
+			            },
+			            "Object": {
+			              "Role": "pi.probability"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "pi_have_probabilities"
+			        }
+			      ]
+			    },
+			    "ps_has_conjecture_hypothetical_n": {
+			      "Binding": {
+			        "ConceptualEntity": "Ps"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ps": {
+			          "Target": {
+			            "Entity": "ps"
+			          }
+			        },
+			        "conjecture.hypothetical_n": {
+			          "Target": {
+			            "Entity": "conjecture.hypothetical_n"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ps"
+			            },
+			            "Object": {
+			              "Role": "conjecture.hypothetical_n"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "PSs_have_hypothetical_n"
+			        }
+			      ]
+			    },
+			    "pi_has_conjecture_hypothetical_n": {
+			      "Binding": {
+			        "ConceptualEntity": "Pi"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pi": {
+			          "Target": {
+			            "Entity": "pi"
+			          }
+			        },
+			        "conjecture.hypothetical_n": {
+			          "Target": {
+			            "Entity": "conjecture.hypothetical_n"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pi"
+			            },
+			            "Object": {
+			              "Role": "conjecture.hypothetical_n"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "pi_have_hypothetical_n"
+			        }
+			      ]
+			    },
+			    "pd_has_conjecture_hypothetical_n": {
+			      "Binding": {
+			        "ConceptualEntity": "Pd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pd": {
+			          "Target": {
+			            "Entity": "pd"
+			          }
+			        },
+			        "conjecture.hypothetical_n": {
+			          "Target": {
+			            "Entity": "conjecture.hypothetical_n"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pd"
+			            },
+			            "Object": {
+			              "Role": "conjecture.hypothetical_n"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "pds_have_hypothetical_n"
+			        }
+			      ]
+			    },
+			    "conjecture_has_hypothetical_n": {
+			      "Binding": {
+			        "ConceptualEntity": "Conjecture"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "conjecture": {
+			          "Target": {
+			            "Entity": "conjecture"
+			          }
+			        },
+			        "conjecture.hypothetical_n": {
+			          "Target": {
+			            "Entity": "conjecture.hypothetical_n"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "conjecture"
+			            },
+			            "Object": {
+			              "Role": "conjecture.hypothetical_n"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "conjectures_have_hypothetical_n"
+			        }
+			      ]
+			    },
+			    "conjecture_has_discovery": {
+			      "Binding": {
+			        "ConceptualEntity": "Conjecture"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "conjecture": {
+			          "Target": {
+			            "Entity": "conjecture"
+			          }
+			        },
+			        "conjecture.discovery": {
+			          "Target": {
+			            "Entity": "conjecture.discovery"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "conjecture"
+			            },
+			            "Object": {
+			              "Role": "conjecture.discovery"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "conjectures_have_discoveries"
+			        }
+			      ]
+			    },
+			    "pd_has_probability": {
+			      "Binding": {
+			        "ConceptualEntity": "Pd"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pd": {
+			          "Target": {
+			            "Entity": "pd"
+			          }
+			        },
+			        "pd.probability": {
+			          "Target": {
+			            "Entity": "pd.probability"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pd"
+			            },
+			            "Object": {
+			              "Role": "pd.probability"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "pds_have_probabilities"
+			        }
+			      ]
+			    },
+			    "road_category_has_eligible_category_rows": {
+			      "Binding": {
+			        "ConceptualEntity": "RoadCategory"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "road_category": {
+			          "Target": {
+			            "Entity": "road_category"
+			          }
+			        },
+			        "road_category.eligible_category_rows": {
+			          "Target": {
+			            "Entity": "road_category.eligible_category_rows"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "road_category"
+			            },
+			            "Object": {
+			              "Role": "road_category.eligible_category_rows"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "road_categories_have_eligible_category_rows"
+			        }
+			      ]
+			    },
+			    "road_category_has_category": {
+			      "Binding": {
+			        "ConceptualEntity": "RoadCategory"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "road_category": {
+			          "Target": {
+			            "Entity": "road_category"
+			          }
+			        },
+			        "road_category.category": {
+			          "Target": {
+			            "Entity": "road_category.category"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "road_category"
+			            },
+			            "Object": {
+			              "Role": "road_category.category"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "road_categories_have_categories"
+			        }
+			      ]
+			    },
+			    "artifact_has_years_before_agriculture": {
+			      "Binding": {
+			        "ConceptualEntity": "Artifacts"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "artifact": {
+			          "Target": {
+			            "Entity": "artifact"
+			          }
+			        },
+			        "artifact.years_before_agriculture": {
+			          "Target": {
+			            "Entity": "artifact.years_before_agriculture"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "artifact"
+			            },
+			            "Object": {
+			              "Role": "artifact.years_before_agriculture"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "artifacts_have_years_before_agriculture"
+			        }
+			      ]
+			    },
+			    "artifact_has_younger_BP1": {
+			      "Binding": {
+			        "ConceptualEntity": "Artifacts"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "artifact": {
+			          "Target": {
+			            "Entity": "artifact"
+			          }
+			        },
+			        "artifact.younger_BP1": {
+			          "Target": {
+			            "Entity": "artifact.younger_BP1"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "artifact"
+			            },
+			            "Object": {
+			              "Role": "artifact.younger_BP1"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "artifacts_have_younger_BP1"
+			        }
+			      ]
+			    },
+			    "artifact_has_older_BP1": {
+			      "Binding": {
+			        "ConceptualEntity": "Artifacts"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "artifact": {
+			          "Target": {
+			            "Entity": "artifact"
+			          }
+			        },
+			        "artifact.older_BP1": {
+			          "Target": {
+			            "Entity": "artifact.older_BP1"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "artifact"
+			            },
+			            "Object": {
+			              "Role": "artifact.older_BP1"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "artifacts_have_older_BP1"
+			        }
+			      ]
+			    },
+			    "artifact_has_mid_BP": {
+			      "Binding": {
+			        "ConceptualEntity": "Artifacts"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "artifact": {
+			          "Target": {
+			            "Entity": "artifact"
+			          }
+			        },
+			        "artifact.mid_BP": {
+			          "Target": {
+			            "Entity": "artifact.mid_BP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "artifact"
+			            },
+			            "Object": {
+			              "Role": "artifact.mid_BP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "artifacts_have_mid_BP"
+			        }
+			      ]
+			    },
+			    "artifact_has_latitude": {
+			      "Binding": {
+			        "ConceptualEntity": "Artifacts"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "artifact": {
+			          "Target": {
+			            "Entity": "artifact"
+			          }
+			        },
+			        "artifact.latitude": {
+			          "Target": {
+			            "Entity": "artifact.latitude"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "artifact"
+			            },
+			            "Object": {
+			              "Role": "artifact.latitude"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "artifacts_have_latitudes"
+			        }
+			      ]
+			    },
+			    "artifact_has_longitude": {
+			      "Binding": {
+			        "ConceptualEntity": "Artifacts"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "artifact": {
+			          "Target": {
+			            "Entity": "artifact"
+			          }
+			        },
+			        "artifact.longitude": {
+			          "Target": {
+			            "Entity": "artifact.longitude"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "artifact"
+			            },
+			            "Object": {
+			              "Role": "artifact.longitude"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "artifacts_have_longitudes"
+			        }
+			      ]
+			    },
+			    "artifact_has_name": {
+			      "Binding": {
+			        "ConceptualEntity": "Artifacts"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "artifact": {
+			          "Target": {
+			            "Entity": "artifact"
+			          }
+			        },
+			        "artifact.name": {
+			          "Target": {
+			            "Entity": "artifact.name"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "artifact"
+			            },
+			            "Object": {
+			              "Role": "artifact.name"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "artifacts_have_names"
+			        },
+			        {
+			          "Name": {
+			            "Subject": {
+			              "Role": "artifact"
+			            },
+			            "Name": {
+			              "Role": "artifact.name"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "names_are_names_IDs_of_artifacts"
+			        }
+			      ]
+			    },
+			    "artifact_has_artifact_count": {
+			      "Binding": {
+			        "ConceptualEntity": "Artifacts"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "artifact": {
+			          "Target": {
+			            "Entity": "artifact"
+			          }
+			        },
+			        "artifact.artifact_count": {
+			          "Target": {
+			            "Entity": "artifact.artifact_count"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "artifact"
+			            },
+			            "Object": {
+			              "Role": "artifact.artifact_count"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "artifacts_have_artifact_count"
+			        }
+			      ]
+			    },
+			    "artifact_has_material": {
+			      "Binding": {
+			        "ConceptualEntity": "Artifacts"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "artifact": {
+			          "Target": {
+			            "Entity": "artifact"
+			          }
+			        },
+			        "artifact.material": {
+			          "Target": {
+			            "Entity": "artifact.material"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "artifact"
+			            },
+			            "Object": {
+			              "Role": "artifact.material"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "artifacts_have_materials"
+			        }
+			      ]
+			    },
+			    "road_locality_in_country": {
+			      "Binding": {
+			        "ConceptualEntity": "RoadLocality"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "road_locality": {
+			          "Target": {
+			            "Entity": "road_locality"
+			          }
+			        },
+			        "road_locality.country": {
+			          "Target": {
+			            "Entity": "road_locality.country"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "road_locality.country"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "road_locality"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "road_locality.country"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "road_localities_are_in_countries"
+			        }
+			      ]
+			    },
+			    "material_hardness_has_material": {
+			      "Binding": {
+			        "ConceptualEntity": "MaterialHardness"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "material_hardness": {
+			          "Target": {
+			            "Entity": "material_hardness"
+			          }
+			        },
+			        "material_hardness.material": {
+			          "Target": {
+			            "Entity": "material_hardness.material"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "material_hardness"
+			            },
+			            "Object": {
+			              "Role": "material_hardness.material"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "material_hardness_have_materials"
+			        }
+			      ]
+			    },
+			    "material_hardness_has_hardness": {
+			      "Binding": {
+			        "ConceptualEntity": "MaterialHardness"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "material_hardness": {
+			          "Target": {
+			            "Entity": "material_hardness"
+			          }
+			        },
+			        "material_hardness.hardness": {
+			          "Target": {
+			            "Entity": "material_hardness.hardness"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "material_hardness"
+			            },
+			            "Object": {
+			              "Role": "material_hardness.hardness"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "material_hardness_have_hardness"
+			        }
+			      ]
+			    },
+			    "material_hardness_has_hardness_bar": {
+			      "Binding": {
+			        "ConceptualEntity": "MaterialHardness"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "material_hardness": {
+			          "Target": {
+			            "Entity": "material_hardness"
+			          }
+			        },
+			        "material_hardness.hardness_bar": {
+			          "Target": {
+			            "Entity": "material_hardness.hardness_bar"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "material_hardness"
+			            },
+			            "Object": {
+			              "Role": "material_hardness.hardness_bar"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "material_hardness_have_hardness_bar"
+			        }
+			      ]
+			    },
+			    "material_hardness_has_article_hardness_for_object": {
+			      "Binding": {
+			        "ConceptualEntity": "MaterialHardness"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "material_hardness": {
+			          "Target": {
+			            "Entity": "material_hardness"
+			          }
+			        },
+			        "article.hardness_for_object": {
+			          "Target": {
+			            "Entity": "article.hardness_for_object"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "material_hardness"
+			            },
+			            "Object": {
+			              "Role": "article.hardness_for_object"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "material_hardness_have_hardness_for_object"
+			        }
+			      ]
+			    },
+			    "road_category_has_road_locality": {
+			      "Binding": {
+			        "ConceptualEntity": "RoadCategory"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "road_category": {
+			          "Target": {
+			            "Entity": "road_category"
+			          }
+			        },
+			        "road_locality": {
+			          "Target": {
+			            "Entity": "road_locality"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "road_category"
+			            },
+			            "Object": {
+			              "Role": "road_locality"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "road_categories_have_road_localities"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "road_locality"
+			            },
+			            "Object": {
+			              "Role": "road_category"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "road_localities_have_road_categories"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+
